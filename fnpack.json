@@ -727,6 +727,18 @@
               "size": 473604394
             }
           }
+        },
+        "0.8.47-1": {
+          "changelog": "跟随官方 GitHub Release 预构建产物自动对齐 hermes-web-ui 版本。",
+          "updated_at": "2026-12-19T14:28:22+08:00",
+          "os_min_version": "1.0.0",
+          "packages": {
+            "all": {
+              "download_url": "https://github.com/yunchui/Fnos-Hermes-Studio/releases/download/v0.8.47-1/fnos-hermes-studio_v0.8.47-1.fpk",
+              "sha256": "8af496cb3c8244466b348b198f2048be2c682a433a8f9767b91dc79e264f4cca",
+              "size": 473646911
+            }
+          }
         }
       }
     },
