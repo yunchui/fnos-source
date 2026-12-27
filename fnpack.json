@@ -783,8 +783,8 @@
           "packages": {
             "all": {
               "download_url": "https://github.com/yunchui/Fnos-Hermes-Studio/releases/download/v0.8.49-1/fnos-hermes-studio_v0.8.49-1.fpk",
-              "sha256": "8beaff25eb2d99b47acdf327d698e70b32d2f95eea16324ed58ed1cbc735fe5f",
-              "size": 628441552
+              "sha256": "d309613b8b3fb15005aca39c912805f8eea95310fe4924119f16cc2c3415de40",
+              "size": 480998847
             }
           }
         }
